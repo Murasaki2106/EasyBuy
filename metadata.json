@@ -1,0 +1,5 @@
+{
+  "name": "Auth E-Commerce Dashboard",
+  "description": "A responsive e-commerce dashboard with authentication, cart management, and profile editing.",
+  "requestFramePermissions": []
+}
